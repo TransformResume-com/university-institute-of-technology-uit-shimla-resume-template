@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/university-institute-of-technology-uit-shimla-resume-template?ref=github)
 
-![University Institute of Technology (UIT), Shimla Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a20978-6c15-738f-b210-43f3ab4cc396/1798123926010.webp)
+![University Institute of Technology (UIT), Shimla Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a20978-6c15-738f-b210-43f3ab4cc396/1798795388454.webp)
 
 [Download the sample PDF](university-institute-of-technology-uit-shimla-resume-template.pdf)
 
